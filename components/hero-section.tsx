@@ -17,7 +17,7 @@ export default function HeroSection() {
             </div>
 
             <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold leading-tight mb-6 text-[#0D9488]">
-              Is Your Business Invisible to AI Search?
+              Is your business INVISIBLE to AI searches?
             </h1>
 
             <p className="text-lg text-gray-600 mb-4 leading-relaxed">
@@ -25,14 +25,14 @@ export default function HeroSection() {
             </p>
 
             <p className="text-gray-500 mb-8">
-              Get your <strong className="text-[#0D9488]">FREE Website Visibility Snapshot</strong> and discover exactly why AI can&apos;t find your business.
+              Get your <strong className="text-[#0D9488]">FREE website visibility snapshot</strong> and discover exactly why AI can&apos;t find your business.
             </p>
 
             <div className="flex flex-wrap gap-6 mb-8">
               {[
-                { icon: Clock, label: '60 Seconds', desc: 'Quick Analysis' },
-                { icon: Gift, label: '100% Free', desc: 'No Card Required' },
-                { icon: Zap, label: 'Instant Results', desc: 'Immediate Access' },
+                { icon: Clock, label: '60 seconds', desc: 'Quick analysis' },
+                { icon: Gift, label: '100% free', desc: 'No card required' },
+                { icon: Zap, label: 'Instant results', desc: 'Immediate access' },
               ].map((item, i) => (
                 <div key={i} className="flex items-center gap-2">
                   <div className="icon-circle-solid w-10 h-10 rounded-full flex items-center justify-center bg-[#0D9488]">
@@ -49,7 +49,7 @@ export default function HeroSection() {
             <div className="flex flex-col sm:flex-row gap-4 items-start">
               <Link href="#audit-form" className="btn-coral inline-flex items-center gap-2 px-6 py-3 rounded-lg font-semibold shadow-lg hover:shadow-xl text-lg">
                 <Search className="w-5 h-5" />
-                Get My FREE Snapshot
+                Get my FREE snapshot
               </Link>
             </div>
           </motion.div>
@@ -61,7 +61,7 @@ export default function HeroSection() {
                   <div className="w-3 h-3 rounded-full bg-red-400" />
                   <div className="w-3 h-3 rounded-full bg-yellow-400" />
                   <div className="w-3 h-3 rounded-full bg-green-400" />
-                  <span className="text-sm text-gray-400 ml-2">AI Search Query</span>
+                  <span className="text-sm text-gray-400 ml-2">AI search query</span>
                 </div>
                 <div className="space-y-4">
                   <div className="bg-gray-50 rounded-lg p-4">
@@ -72,8 +72,8 @@ export default function HeroSection() {
                     <div className="flex items-start gap-3">
                       <AlertTriangle className="w-5 h-5 text-red-500 mt-0.5" />
                       <div>
-                        <p className="text-sm font-medium text-red-700">AI Response:</p>
-                        <p className="text-sm text-red-600 italic mt-1">&quot;I found several options, but I couldn&apos;t find specific information about [Your Business]...&quot;</p>
+                        <p className="text-sm font-medium text-red-700">AI response:</p>
+                        <p className="text-sm text-red-600 italic mt-1">&quot;I found several options, but I couldn&apos;t find specific information about [your business]...&quot;</p>
                       </div>
                     </div>
                   </div>
@@ -100,9 +100,9 @@ export default function HeroSection() {
 
         <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.4 }} className="flex flex-wrap justify-center gap-8 mt-16 pt-8 border-t border-gray-100">
           {[
-            { icon: Clock, label: '60 Seconds', desc: 'Quick and easy' },
-            { icon: Gift, label: '100% Free', desc: 'No hidden costs' },
-            { icon: Zap, label: 'Instant Results', desc: 'Immediate access' },
+            { icon: Clock, label: '60 seconds', desc: 'Quick and easy' },
+            { icon: Gift, label: '100% free', desc: 'No hidden costs' },
+            { icon: Zap, label: 'Instant results', desc: 'Immediate access' },
           ].map((item, index) => (
             <div key={index} className="flex flex-col items-center text-center">
               <div className="w-14 h-14 rounded-full bg-[#0D9488] flex items-center justify-center mb-3">

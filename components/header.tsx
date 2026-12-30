@@ -14,7 +14,7 @@ export default function Header() {
             <div className="relative w-10 h-10">
               <Image
                 src="/logo.png"
-                alt="AiConsultancy.org.uk Logo"
+                alt="AiConsultancy.org.uk logo"
                 fill
                 className="object-contain"
                 priority
@@ -39,7 +39,7 @@ export default function Header() {
             {/* Consultant */}
             <div className="hidden lg:flex items-center gap-1 text-sm text-gray-600">
               <span className="font-medium">Mark Fenty</span>
-              <span>&middot; Consultant &amp; Founder</span>
+              <span>&middot; Consultant &amp; founder</span>
             </div>
 
             {/* CTA Button */}
@@ -47,7 +47,7 @@ export default function Header() {
               href="#audit-form"
               className="btn-coral px-4 py-2 rounded-lg text-sm font-medium shadow-sm"
             >
-              Start Assessment
+              Start assessment
             </Link>
           </div>
         </div>

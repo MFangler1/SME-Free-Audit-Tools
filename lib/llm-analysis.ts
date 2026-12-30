@@ -95,7 +95,7 @@ SCORING GUIDELINES:
 - 20-39: Poor visibility
 - 0-19: Very poor
 
-Respond with raw JSON only. Do not include code blocks, markdown, or any other formatting.`;
+Write customer-facing descriptions, recommendations and explanations in British English and normal sentence case. Capitalise only sentence beginnings, proper nouns and recognised acronyms. Do not use title case for headings or unnecessary uppercase emphasis. Preserve the exact JSON keys and confidence values. Respond with raw JSON only. Do not include code blocks, markdown, or any other formatting.`;
 
   const response = await fetch('https://apps.abacus.ai/v1/chat/completions', {
     method: 'POST',

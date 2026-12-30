@@ -48,7 +48,7 @@ interface AnalysisData {
 const STAGES = [
   'Checking your website...',
   'Crawling your pages...',
-  'Analyzing AI visibility...',
+  'Analysing AI visibility...',
   'Generating your report...',
 ];
 
@@ -214,10 +214,10 @@ export default function AuditForm() {
       <div className="text-center mb-8">
         <div className="inline-flex items-center gap-2 bg-[#F0FDFA] border border-[#0D9488] text-[#0D9488] rounded-full px-4 py-1.5 mb-4">
           <Gift className="w-4 h-4" />
-          <span className="text-sm font-medium">100% Free Assessment</span>
+          <span className="text-sm font-medium">100% free assessment</span>
         </div>
         <h2 className="text-2xl md:text-3xl font-bold text-[#0D9488] mb-3">
-          Get Your FREE Website Visibility Snapshot
+          Get your FREE website visibility snapshot
         </h2>
         <p className="text-gray-600">
           Enter your website URL and discover how AI search systems currently see your business.
@@ -272,7 +272,7 @@ export default function AuditForm() {
             </div>
 
             <div>
-              <label htmlFor="email" className="block text-sm font-medium text-gray-700 mb-2">Email Address <span className="text-red-500">*</span></label>
+              <label htmlFor="email" className="block text-sm font-medium text-gray-700 mb-2">Email address <span className="text-red-500">*</span></label>
               <div className="relative">
                 <Mail className="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-[#0D9488]" />
                 <input type="email" id="email" value={email} onChange={(e) => setEmail(e.target.value)} placeholder="you@company.com" className="w-full pl-12 pr-4 py-3.5 border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#0D9488] focus:border-[#0D9488] outline-none transition-all text-gray-900 placeholder:text-gray-400 bg-gray-50 focus:bg-white" required />
@@ -280,17 +280,17 @@ export default function AuditForm() {
             </div>
 
             <div>
-              <label htmlFor="businessName" className="block text-sm font-medium text-gray-700 mb-2">Business Name <span className="text-gray-400">(optional)</span></label>
+              <label htmlFor="businessName" className="block text-sm font-medium text-gray-700 mb-2">Business name <span className="text-gray-400">(optional)</span></label>
               <div className="relative">
                 <Building2 className="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-[#0D9488]" />
-                <input type="text" id="businessName" value={businessName} onChange={(e) => setBusinessName(e.target.value)} placeholder="Your Company Name" className="w-full pl-12 pr-4 py-3.5 border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#0D9488] focus:border-[#0D9488] outline-none transition-all text-gray-900 placeholder:text-gray-400 bg-gray-50 focus:bg-white" />
+                <input type="text" id="businessName" value={businessName} onChange={(e) => setBusinessName(e.target.value)} placeholder="Your company name" className="w-full pl-12 pr-4 py-3.5 border border-gray-200 rounded-lg focus:ring-2 focus:ring-[#0D9488] focus:border-[#0D9488] outline-none transition-all text-gray-900 placeholder:text-gray-400 bg-gray-50 focus:bg-white" />
               </div>
               <p className="text-xs text-gray-500 mt-1">We&apos;ll try to detect this from your website if not provided</p>
             </div>
 
             <button type="submit" className="w-full btn-coral py-4 rounded-lg font-semibold text-lg shadow-lg hover:shadow-xl flex items-center justify-center gap-2">
               <Search className="w-5 h-5" />
-              Start Your Free AI Assessment Now
+              Start your free AI assessment now
               <ArrowRight className="w-5 h-5" />
             </button>
 

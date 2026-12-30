@@ -15,7 +15,7 @@ export default function Footer() {
           <div>
             <div className="flex items-center gap-3 mb-4">
               <div className="relative w-10 h-10">
-                <Image src="/logo.png" alt="AiConsultancy.org.uk Logo" fill className="object-contain" />
+                <Image src="/logo.png" alt="AiConsultancy.org.uk logo" fill className="object-contain" />
               </div>
               <span className="text-lg font-semibold text-white">AiConsultancy</span>
             </div>
@@ -29,7 +29,7 @@ export default function Footer() {
 
           {/* Column 2 - Contact */}
           <div>
-            <h4 className="text-white font-bold mb-4">Contact Information</h4>
+            <h4 className="text-white font-bold mb-4">Contact information</h4>
             <div className="space-y-3">
               <a 
                 href="mailto:Support@AiConsultancy.org.uk" 
@@ -40,14 +40,14 @@ export default function Footer() {
               </a>
               <div className="flex items-center gap-2 text-white font-bold text-sm">
                 <Users className="w-4 h-4" />
-                <span><strong className="text-white">Consultant &amp; Founder:</strong> Mark Fenty</span>
+                <span><strong className="text-white">Consultant &amp; founder:</strong> Mark Fenty</span>
               </div>
             </div>
           </div>
 
           {/* Column 3 - Mission */}
           <div>
-            <h4 className="text-white font-bold mb-4">Our Mission</h4>
+            <h4 className="text-white font-bold mb-4">Our mission</h4>
             <p className="text-gray-300 text-sm mb-3">
               Making AI accessible and affordable for businesses of all sizes. We believe every organisation deserves to harness the power of artificial intelligence.
             </p>
@@ -62,7 +62,7 @@ export default function Footer() {
       <div className="border-t border-gray-700">
         <div className="max-w-6xl mx-auto px-4 py-4">
           <p className="text-center text-white font-bold text-sm">
-            © {currentYear} AiConsultancy.org.uk. All rights reserved. | Professional AI Solutions for Modern UK Businesses
+            © {currentYear} AiConsultancy.org.uk. All rights reserved. | Professional AI solutions for modern UK businesses
           </p>
         </div>
       </div>
