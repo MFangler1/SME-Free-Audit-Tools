@@ -24,3 +24,9 @@ Keep the working website at https://seo.aiconsultancy.org.uk/ available until a 
 
 ## Current status
 Migration preparation only. Sentence-case changes are included in this branch. Production code, DNS and data have not been changed; no deployment or build is asserted. The original archive and database export remain the next critical prerequisites. This branch is not production-ready.
+
+## Export recovery update (30 December 2026)
+- Abacus management console identifies the deployed version as **Add SendFox contact on new audit**, deployed 29 September 2026 at 5:52 PM (as displayed). The Abacus export agent identified checkpoint `60b901b`; source bytes have not yet independently verified that claim.
+- An intervening version is labelled “Rename to Snapshot, remove paid offer, add closing promo”; the older GitHub PR may still contain a superseded paid-offer design. Do not reintroduce it without comparison against the exact deployed version.
+- Original archive link displayed “Could not read this file”; alternate file-manager download also failed. A fresh, source-only ZIP was requested with no live changes or GitHub push; exact bytes pending.
+- GitHub repository visibility is verified **public**. Never push an unreviewed archive, credentials, customer records, secrets, or database exports into it; use a private repository/backup for sensitive material if required, with owner approval before changing visibility.
