@@ -204,10 +204,10 @@ export default function AuditReport({ result }: AuditReportProps) {
       >
         <div className="inline-flex items-center gap-2 bg-[#F0FDFA] border border-[#0D9488] text-[#0D9488] rounded-full px-4 py-2 mb-4">
           <CheckCircle className="w-4 h-4" />
-          <span className="text-sm font-medium">FREE Snapshot Complete</span>
+          <span className="text-sm font-medium">FREE snapshot complete</span>
         </div>
         <h2 className="text-2xl md:text-3xl font-bold text-[#0D9488] mb-2">
-          Your FREE Website Visibility Snapshot
+          Your FREE website visibility snapshot
         </h2>
         <p className="text-gray-600">
           for <span className="font-medium text-[#0D9488]">{result?.url || 'your website'}</span>
@@ -278,7 +278,7 @@ export default function AuditReport({ result }: AuditReportProps) {
         )}
       </motion.div>
 
-      {/* Section 1: How AI Currently Sees You */}
+      {/* Section 1: How AI currently sees you */}
       <motion.section
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
@@ -289,7 +289,7 @@ export default function AuditReport({ result }: AuditReportProps) {
           <div className="w-10 h-10 bg-[#F0FDFA] rounded-lg flex items-center justify-center">
             <Eye className="w-5 h-5 text-[#0D9488]" />
           </div>
-          <h3 className="text-xl font-bold text-[#0D9488]">How AI Currently Sees You</h3>
+          <h3 className="text-xl font-bold text-[#0D9488]">How AI currently sees you</h3>
         </div>
 
         <div className="bg-gray-50 rounded-xl p-5 mb-6">
@@ -301,7 +301,7 @@ export default function AuditReport({ result }: AuditReportProps) {
         <div className="flex flex-wrap items-center gap-4">
           <div className={`inline-flex items-center gap-2 px-3 py-1.5 rounded-full ${confidenceBadge.bg} ${confidenceBadge.text}`}>
             {confidenceBadge.icon}
-            <span className="text-sm font-medium">{result?.confidenceLevel || 'Low'} Confidence</span>
+            <span className="text-sm font-medium">{result?.confidenceLevel || 'Low'} confidence</span>
           </div>
           <p className="text-sm text-gray-500">
             {result?.confidenceLevel === 'High' 
@@ -317,11 +317,11 @@ export default function AuditReport({ result }: AuditReportProps) {
         {analysis?.facts_found && (
           <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {[
-              { key: 'who', label: 'Target Audience', icon: Target, value: analysis.facts_found.who },
-              { key: 'what', label: 'Services/Products', icon: FileText, value: analysis.facts_found.what },
-              { key: 'where', label: 'Service Area', icon: Map, value: analysis.facts_found.where },
-              { key: 'why', label: 'Value Proposition', icon: Sparkles, value: analysis.facts_found.why },
-              { key: 'proof', label: 'Credentials/Proof', icon: Award, value: analysis.facts_found.proof },
+              { key: 'who', label: 'Target audience', icon: Target, value: analysis.facts_found.who },
+              { key: 'what', label: 'Services/products', icon: FileText, value: analysis.facts_found.what },
+              { key: 'where', label: 'Service area', icon: Map, value: analysis.facts_found.where },
+              { key: 'why', label: 'Value proposition', icon: Sparkles, value: analysis.facts_found.why },
+              { key: 'proof', label: 'Credentials/proof', icon: Award, value: analysis.facts_found.proof },
             ].map((fact) => (
               <div key={fact.key} className="bg-[#F0FDFA] border border-[#0D9488]/20 rounded-lg p-4">
                 <div className="flex items-center gap-2 mb-2">
@@ -337,7 +337,7 @@ export default function AuditReport({ result }: AuditReportProps) {
         )}
       </motion.section>
 
-      {/* Section 2: Critical Issues Found */}
+      {/* Section 2: Critical issues found */}
       <motion.section
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
@@ -348,7 +348,7 @@ export default function AuditReport({ result }: AuditReportProps) {
           <div className="w-10 h-10 bg-red-50 rounded-lg flex items-center justify-center">
             <AlertTriangle className="w-5 h-5 text-red-500" />
           </div>
-          <h3 className="text-xl font-bold text-[#0D9488]">Critical Issues Found</h3>
+          <h3 className="text-xl font-bold text-[#0D9488]">Critical issues found</h3>
         </div>
 
         <div className="space-y-4">
@@ -372,7 +372,7 @@ export default function AuditReport({ result }: AuditReportProps) {
             <div className="bg-green-50 border border-green-100 rounded-lg p-4">
               <h4 className="font-medium text-green-800 mb-2 flex items-center gap-2">
                 <CheckCircle className="w-4 h-4" />
-                Schema Types Present
+                Schema types present
               </h4>
               {(analysis.schema_status.types_present?.length || 0) > 0 ? (
                 <div className="flex flex-wrap gap-2">
@@ -389,7 +389,7 @@ export default function AuditReport({ result }: AuditReportProps) {
             <div className="bg-amber-50 border border-amber-100 rounded-lg p-4">
               <h4 className="font-medium text-amber-800 mb-2 flex items-center gap-2">
                 <HelpCircle className="w-4 h-4" />
-                Missing Schema Types
+                Missing schema types
               </h4>
               {(analysis.schema_status.types_missing?.length || 0) > 0 ? (
                 <div className="flex flex-wrap gap-2">
@@ -406,12 +406,12 @@ export default function AuditReport({ result }: AuditReportProps) {
           </div>
         )}
 
-        {/* Content Gaps */}
+        {/* Content gaps */}
         {analysis?.content_gaps && (analysis.content_gaps.length || 0) > 0 && (
           <div className="mt-4 bg-blue-50 border border-blue-100 rounded-lg p-4">
             <h4 className="font-medium text-blue-800 mb-2 flex items-center gap-2">
               <MessageSquare className="w-4 h-4" />
-              Content Gaps
+              Content gaps
             </h4>
             <ul className="space-y-1">
               {analysis.content_gaps.map((gap, i) => (
@@ -436,7 +436,7 @@ export default function AuditReport({ result }: AuditReportProps) {
           <div className="w-10 h-10 bg-white/20 rounded-lg flex items-center justify-center">
             <TrendingUp className="w-5 h-5" />
           </div>
-          <h3 className="text-xl font-bold">Your AI Discoverability Score</h3>
+          <h3 className="text-xl font-bold">Your AI discoverability score</h3>
         </div>
 
         <div className="flex flex-col md:flex-row items-center gap-8">
@@ -457,7 +457,7 @@ export default function AuditReport({ result }: AuditReportProps) {
         </div>
       </motion.section>
 
-      {/* Section 4: What's Next - Full AI Visibility Action Plan CTA */}
+      {/* Section 4: What's Next - full AI visibility action plan CTA */}
       <motion.section
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
@@ -468,7 +468,7 @@ export default function AuditReport({ result }: AuditReportProps) {
         <div className="absolute top-4 right-4">
           <div className="bg-[#E96D4B] text-white px-3 py-1 rounded-full text-xs font-bold flex items-center gap-1 animate-pulse">
             <Clock className="w-3 h-3" />
-            LIMITED TIME OFFER
+            Limited time offer
           </div>
         </div>
 
@@ -477,13 +477,13 @@ export default function AuditReport({ result }: AuditReportProps) {
             <Zap className="w-5 h-5 text-white" />
           </div>
           <div>
-            <h3 className="text-xl font-bold text-[#0D9488]">Ready to Fix These Issues?</h3>
-            <p className="text-sm text-gray-600">Get your Full AI Visibility Action Plan</p>
+            <h3 className="text-xl font-bold text-[#0D9488]">Ready to fix these issues?</h3>
+            <p className="text-sm text-gray-600">Get your full AI visibility action plan</p>
           </div>
         </div>
 
         <p className="text-gray-700 mb-6">
-          This <strong>FREE Snapshot</strong> shows you <em>what&apos;s wrong</em>. Your <strong>Full AI Visibility Action Plan</strong> shows you exactly <em>how to fix it</em> — with step-by-step implementation guidance tailored to your business.
+          This <strong>FREE snapshot</strong> shows you <em>what&apos;s wrong</em>. Your <strong>full AI visibility action plan</strong> shows you exactly <em>how to fix it</em> with step-by-step implementation guidance tailored to your business.
         </p>
 
         {/* FOMO Discount Banner */}
@@ -492,7 +492,7 @@ export default function AuditReport({ result }: AuditReportProps) {
             <div className="flex items-center gap-3">
               <Percent className="w-8 h-8 text-[#E96D4B]" />
               <div>
-                <p className="font-bold text-lg">30% OFF — Order Within 7 Days</p>
+                <p className="font-bold text-lg">30% off: order within 7 days</p>
                 <p className="text-white/80 text-sm">Your discount expires 7 days from today</p>
               </div>
             </div>
@@ -507,7 +507,7 @@ export default function AuditReport({ result }: AuditReportProps) {
         <div className="bg-white rounded-xl p-6 mb-6 border border-gray-100">
           <h4 className="font-bold text-[#0D9488] mb-4 flex items-center gap-2">
             <FileText className="w-5 h-5" />
-            Your Full Action Plan Includes:
+            Your full action plan includes:
           </h4>
           
           <div className="space-y-4">
@@ -516,8 +516,8 @@ export default function AuditReport({ result }: AuditReportProps) {
                 <Eye className="w-4 h-4 text-[#0D9488]" />
               </div>
               <div>
-                <p className="font-medium text-gray-900">In-Depth Website & AI Search Visibility Analysis</p>
-                <p className="text-sm text-gray-600">More detailed than this snapshot — covering every page, every gap, every opportunity</p>
+                <p className="font-medium text-gray-900">In-depth website & AI search visibility analysis</p>
+                <p className="text-sm text-gray-600">More detailed than this snapshot, covering every page, every gap, every opportunity</p>
               </div>
             </div>
 
@@ -526,7 +526,7 @@ export default function AuditReport({ result }: AuditReportProps) {
                 <BarChart3 className="w-4 h-4 text-[#0D9488]" />
               </div>
               <div>
-                <p className="font-medium text-gray-900">Google Analytics–Driven Baseline Report</p>
+                <p className="font-medium text-gray-900">Google Analytics-driven baseline report</p>
                 <p className="text-sm text-gray-600">We&apos;ll establish your current traffic baseline so you can measure real improvement</p>
               </div>
             </div>
@@ -536,7 +536,7 @@ export default function AuditReport({ result }: AuditReportProps) {
                 <LineChart className="w-4 h-4 text-[#0D9488]" />
               </div>
               <div>
-                <p className="font-medium text-gray-900">Proposed ROI Projection</p>
+                <p className="font-medium text-gray-900">Proposed ROI projection</p>
                 <p className="text-sm text-gray-600">See exactly what results you can expect when the plan is implemented correctly</p>
               </div>
             </div>
@@ -546,7 +546,7 @@ export default function AuditReport({ result }: AuditReportProps) {
                 <Target className="w-4 h-4 text-[#0D9488]" />
               </div>
               <div>
-                <p className="font-medium text-gray-900">Structured Data Implementation Guide</p>
+                <p className="font-medium text-gray-900">Structured data implementation guide</p>
                 <p className="text-sm text-gray-600">Exact JSON-LD code snippets ready to copy and paste into your website</p>
               </div>
             </div>
@@ -556,7 +556,7 @@ export default function AuditReport({ result }: AuditReportProps) {
                 <MessageSquare className="w-4 h-4 text-[#0D9488]" />
               </div>
               <div>
-                <p className="font-medium text-gray-900">AI-Centric Content Roadmap</p>
+                <p className="font-medium text-gray-900">AI-centric content roadmap</p>
                 <p className="text-sm text-gray-600">15-20 specific questions your content should answer, grouped into priority clusters</p>
               </div>
             </div>
@@ -567,15 +567,15 @@ export default function AuditReport({ result }: AuditReportProps) {
         <div className="bg-white border border-gray-100 rounded-xl p-5 mb-6">
           <h4 className="font-bold text-[#0D9488] mb-3 flex items-center gap-2">
             <Users className="w-5 h-5" />
-            Flexible Implementation Options
+            Flexible implementation options
           </h4>
           <p className="text-gray-600 text-sm mb-3">
-            Once you have your Action Plan, you can:
+            Once you have your action plan, you can:
           </p>
           <ul className="space-y-2 text-sm text-gray-700">
             <li className="flex items-start gap-2">
               <CheckCircle className="w-4 h-4 text-[#0D9488] mt-0.5 flex-shrink-0" />
-              <span><strong>Implement it yourself</strong> or hand it to your internal team or Media Management Agent</span>
+              <span><strong>Implement it yourself</strong> or hand it to your internal team or media management agent</span>
             </li>
             <li className="flex items-start gap-2">
               <CheckCircle className="w-4 h-4 text-[#0D9488] mt-0.5 flex-shrink-0" />
@@ -602,11 +602,11 @@ export default function AuditReport({ result }: AuditReportProps) {
             {stage2Interest ? (
               <>
                 <CheckCircle className="w-5 h-5" />
-                Interest Registered — We&apos;ll Be in Touch!
+                Interest registered. We&apos;ll be in touch!
               </>
             ) : (
               <>
-                Get My Full Action Plan — 30% Off
+                Get my full action plan: 30% off
                 <ArrowRight className="w-5 h-5" />
               </>
             )}
@@ -624,7 +624,7 @@ export default function AuditReport({ result }: AuditReportProps) {
             className="mt-4 p-4 bg-[#F0FDFA] border border-[#0D9488]/30 rounded-lg"
           >
             <p className="text-[#0F766E] text-sm">
-              <strong>Excellent choice!</strong> We&apos;ve registered your interest and will be in touch within 24 hours with payment details and next steps for your personalised Full AI Visibility Action Plan.
+              <strong>Excellent choice!</strong> We&apos;ve registered your interest and will be in touch within 24 hours with payment details and next steps for your personalised full AI visibility action plan.
             </p>
           </motion.div>
         )}

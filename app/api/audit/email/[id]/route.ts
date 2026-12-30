@@ -28,12 +28,12 @@ export async function POST(
     const htmlBody = `
       <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; color: #1F2937;">
         <h2 style="color: #0D9488; border-bottom: 2px solid #0D9488; padding-bottom: 10px;">
-          Your AI Visibility Snapshot is ready
+          Your AI visibility snapshot is ready
         </h2>
-        <p style="font-size: 16px;">Hi${greetingName}, here is your free AI Visibility Snapshot for <a href="${audit.url}" style="color: #0D9488;">${business}</a>.</p>
+        <p style="font-size: 16px;">Hi${greetingName}, here is your free AI visibility snapshot for <a href="${audit.url}" style="color: #0D9488;">${business}</a>.</p>
 
         <div style="background: #f0fdfa; padding: 20px; border-radius: 8px; margin: 20px 0; border-left: 4px solid #0D9488; text-align: center;">
-          <p style="margin: 0; color: #0F766E; font-size: 14px; text-transform: uppercase; letter-spacing: 1px;">Your AI Discoverability Score</p>
+          <p style="margin: 0; color: #0F766E; font-size: 14px; letter-spacing: 1px;">Your AI discoverability score</p>
           <p style="margin: 8px 0 0; color: #0D9488; font-size: 48px; font-weight: bold;">${score}<span style="font-size: 22px; color: #0F766E;">/100</span></p>
         </div>
 
@@ -55,12 +55,12 @@ export async function POST(
         deployment_token: process.env.ABACUSAI_API_KEY,
         app_id: process.env.WEB_APP_ID,
         notification_id: process.env.NOTIF_ID_YOUR_AUDIT_REPORT,
-        subject: `Your AI Visibility Snapshot: ${score}/100 for ${business}`,
+        subject: `Your AI visibility snapshot: ${score}/100 for ${business}`,
         body: htmlBody,
         is_html: true,
         recipient_email: audit.email,
         sender_email: `noreply@${new URL(appUrl).hostname}`,
-        sender_alias: 'AI Visibility Audit',
+        sender_alias: 'AI visibility audit',
       }),
     });
 

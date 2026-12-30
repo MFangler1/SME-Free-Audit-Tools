@@ -42,7 +42,7 @@ async function sendAdminNotification(auditData: {
     const htmlBody = `
       <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto;">
         <h2 style="color: #008080; border-bottom: 2px solid #008080; padding-bottom: 10px;">
-          New AI Visibility Audit Submitted
+          New AI visibility audit submitted
         </h2>
         <div style="background: #f0fdfa; padding: 24px; border-radius: 8px; margin: 20px 0; border-left: 4px solid #0D9488;">
           ${auditData.businessName ? `<p style="margin: 0 0 6px; font-size: 22px; font-weight: bold; color: #0F766E;">${auditData.businessName}</p>` : ''}
@@ -54,7 +54,7 @@ async function sendAdminNotification(auditData: {
         </div>
         <div style="background: #f9fafb; padding: 20px; border-radius: 8px; margin: 20px 0;">
           <p style="margin: 10px 0;"><strong>Website URL:</strong> <a href="${auditData.url}">${auditData.url}</a></p>
-          ${auditData.score !== undefined ? `<p style="margin: 10px 0;"><strong>AI Visibility Score:</strong> ${auditData.score}/100</p>` : ''}
+          ${auditData.score !== undefined ? `<p style="margin: 10px 0;"><strong>AI visibility score:</strong> ${auditData.score}/100</p>` : ''}
         </div>
         <p style="color: #666; font-size: 12px;">
           Submitted at: ${new Date().toLocaleString('en-GB', { timeZone: 'Europe/London' })}
@@ -69,7 +69,7 @@ async function sendAdminNotification(auditData: {
         deployment_token: process.env.ABACUSAI_API_KEY,
         app_id: process.env.WEB_APP_ID,
         notification_id: process.env.NOTIF_ID_NEW_AUDIT_SUBMISSION,
-        subject: `New Audit: ${auditData.url}`,
+        subject: `New audit: ${auditData.url}`,
         body: htmlBody,
         is_html: true,
         recipient_email: 'mark.fenty@gmail.com',
@@ -100,12 +100,12 @@ async function sendVisitorConfirmation(data: {
     const htmlBody = `
       <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; color: #1F2937;">
         <h2 style="color: #0D9488; border-bottom: 2px solid #0D9488; padding-bottom: 10px;">
-          Your Free AI Visibility Snapshot is ready
+          Your free AI visibility snapshot is ready
         </h2>
         <p style="font-size: 16px;">Hi${data.businessName ? ` ${data.businessName}` : ''}, thanks for running a free snapshot for <a href="${data.url}" style="color: #0D9488;">${data.url}</a>.</p>
 
         <div style="background: #f0fdfa; padding: 20px; border-radius: 8px; margin: 20px 0; border-left: 4px solid #0D9488; text-align: center;">
-          <p style="margin: 0; color: #0F766E; font-size: 14px; text-transform: uppercase; letter-spacing: 1px;">Your AI Discoverability Score</p>
+          <p style="margin: 0; color: #0F766E; font-size: 14px; letter-spacing: 1px;">Your AI discoverability score</p>
           <p style="margin: 8px 0 0; color: #0D9488; font-size: 48px; font-weight: bold;">${data.score}<span style="font-size: 22px; color: #0F766E;">/100</span></p>
         </div>
 
@@ -113,9 +113,9 @@ async function sendVisitorConfirmation(data: {
 
         <div style="background: #fffbeb; padding: 20px; border-radius: 8px; margin: 20px 0; border-left: 4px solid #f59e0b;">
           <h3 style="margin-top: 0; color: #92400e;">Ready to fix what's holding you back?</h3>
-          <p style="margin: 10px 0; color: #92400e;">The <strong>Full AI Visibility Action Plan</strong> gives you a detailed analysis, a Google Analytics baseline, ROI projection, a structured data guide, and a content roadmap — with DIY or done-for-you implementation options.</p>
-          <p style="margin: 10px 0; color: #92400e;"><strong>£197</strong> standard — or <strong>£138 (30% off)</strong> if you order by <strong>${discountDeadline}</strong>.</p>
-          <p style="margin: 16px 0 0;"><a href="${appUrl}" style="background: #0D9488; color: #ffffff; padding: 12px 24px; border-radius: 6px; text-decoration: none; font-weight: bold; display: inline-block;">Get My Full Action Plan</a></p>
+          <p style="margin: 10px 0; color: #92400e;">The <strong>full AI visibility action plan</strong> gives you a detailed analysis, a Google Analytics baseline, ROI projection, a structured data guide, and a content roadmap with DIY or done-for-you implementation options.</p>
+          <p style="margin: 10px 0; color: #92400e;"><strong>£197</strong> standard, or <strong>£138 (30% off)</strong> if you order by <strong>${discountDeadline}</strong>.</p>
+          <p style="margin: 16px 0 0;"><a href="${appUrl}" style="background: #0D9488; color: #ffffff; padding: 12px 24px; border-radius: 6px; text-decoration: none; font-weight: bold; display: inline-block;">Get my full action plan</a></p>
         </div>
 
         <p style="color: #6b7280; font-size: 13px;">Questions? Just reply to this email or contact Mark Fenty at Support@AiConsultancy.org.uk.</p>
@@ -129,12 +129,12 @@ async function sendVisitorConfirmation(data: {
         deployment_token: process.env.ABACUSAI_API_KEY,
         app_id: process.env.WEB_APP_ID,
         notification_id: process.env.NOTIF_ID_FREE_SNAPSHOT_CONFIRMATION,
-        subject: `Your AI Visibility Snapshot: ${data.score}/100 for ${data.businessName || data.url}`,
+        subject: `Your AI visibility snapshot: ${data.score}/100 for ${data.businessName || data.url}`,
         body: htmlBody,
         is_html: true,
         recipient_email: data.email,
         sender_email: `noreply@${new URL(appUrl).hostname}`,
-        sender_alias: 'AI Visibility Audit',
+        sender_alias: 'AI visibility audit',
       }),
     });
   } catch (error) {
@@ -233,7 +233,7 @@ export async function POST(request: NextRequest) {
         }
 
         // Analyze with LLM
-        sendProgress('processing', 'Analyzing AI visibility...', 55);
+        sendProgress('processing', 'Analysing AI visibility...', 55);
         
         const analysis = await analyzeWithLLM(crawlResult.pages, businessName);
 

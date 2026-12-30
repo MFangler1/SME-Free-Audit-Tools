@@ -90,7 +90,7 @@ export async function GET(
       new Paragraph({
         alignment: AlignmentType.CENTER,
         spacing: { after: 60 },
-        children: [new TextRun({ text: 'Your FREE Website Visibility Snapshot', bold: true, size: 36, color: TEAL_DARK })],
+        children: [new TextRun({ text: 'Your FREE website visibility snapshot', bold: true, size: 36, color: TEAL_DARK })],
       }),
       new Paragraph({
         alignment: AlignmentType.CENTER,
@@ -150,7 +150,7 @@ export async function GET(
     }
 
     // How AI sees you
-    children.push(heading('How AI Currently Sees You'));
+    children.push(heading('How AI currently sees you'));
     children.push(
       new Paragraph({
         spacing: { after: 120 },
@@ -158,14 +158,14 @@ export async function GET(
       })
     );
     children.push(labelValue('Confidence level', confidence));
-    children.push(labelValue('Target Audience', facts.who || ''));
-    children.push(labelValue('Services / Products', facts.what || ''));
-    children.push(labelValue('Service Area', facts.where || ''));
-    children.push(labelValue('Value Proposition', facts.why || ''));
-    children.push(labelValue('Credentials / Proof', facts.proof || ''));
+    children.push(labelValue('Target audience', facts.who || ''));
+    children.push(labelValue('Services / products', facts.what || ''));
+    children.push(labelValue('Service area', facts.where || ''));
+    children.push(labelValue('Value proposition', facts.why || ''));
+    children.push(labelValue('Credentials / proof', facts.proof || ''));
 
     // Critical issues
-    children.push(heading('Critical Issues Found'));
+    children.push(heading('Critical issues found'));
     if (gaps.length) {
       gaps.forEach((g) => children.push(bullet(g)));
     } else {
@@ -173,23 +173,23 @@ export async function GET(
     }
 
     // Schema
-    children.push(heading('Structured Data (Schema)'));
+    children.push(heading('Structured data (schema)'));
     children.push(labelValue('Schema types present', typesPresent.length ? typesPresent.join(', ') : 'None detected'));
     children.push(labelValue('Missing schema types', typesMissing.length ? typesMissing.join(', ') : 'All critical schemas present'));
 
     if (contentGaps.length) {
-      children.push(heading('Content Gaps'));
+      children.push(heading('Content gaps'));
       contentGaps.forEach((c) => children.push(bullet(c)));
     }
 
     // What's next
-    children.push(heading('Ready to Fix These Issues?'));
+    children.push(heading('Ready to fix these issues?'));
     children.push(
       new Paragraph({
         spacing: { after: 120 },
         children: [
           new TextRun({
-            text: 'This FREE Snapshot shows you what’s wrong. Your Full AI Visibility Action Plan shows you exactly how to fix it — with an in-depth analysis, a Google Analytics baseline, an ROI projection, a structured data implementation guide, and an AI-centric content roadmap.',
+            text: 'This FREE snapshot shows you what’s wrong. Your full AI visibility action plan shows you exactly how to fix it with an in-depth analysis, a Google Analytics baseline, an ROI projection, a structured data implementation guide, and an AI-centric content roadmap.',
             size: 22,
             color: '374151',
           }),
@@ -200,7 +200,7 @@ export async function GET(
       new Paragraph({
         spacing: { after: 200 },
         children: [
-          new TextRun({ text: '£197 standard — or £138 (30% off) if you order within 7 days.', bold: true, size: 22, color: NAVY }),
+          new TextRun({ text: '£197 standard, or £138 (30% off) if you order within 7 days.', bold: true, size: 22, color: NAVY }),
         ],
       })
     );
@@ -215,7 +215,7 @@ export async function GET(
       }),
       new Paragraph({
         alignment: AlignmentType.CENTER,
-        children: [new TextRun({ text: 'Consultant & Founder, AI Consultancy', size: 20, color: '6B7280' })],
+        children: [new TextRun({ text: 'Consultant & founder, AI Consultancy', size: 20, color: '6B7280' })],
       }),
       new Paragraph({
         alignment: AlignmentType.CENTER,
